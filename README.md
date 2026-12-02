@@ -5,4 +5,4 @@ Slide deck (GEO214A, UC Santa Barbara): how flooding, power outage and house dam
 - `index.html` — the whole deck in one self-contained file (images, styles and animations are inlined).
 - Navigate with ← / → keys or the Prev / Next buttons; click any map to zoom.
 
-Live site (after GitHub Pages is enabled): `https://<your-github-username>.github.io/hurricane_GEO214A/`
+Live site (after GitHub Pages is enabled): `https://<your-github-username>.github.io/hurricane_GEOG214A/`
